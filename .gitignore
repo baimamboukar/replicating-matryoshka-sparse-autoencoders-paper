@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.claude/
+
+# Local Modal / cache artifacts (large activation memmaps live on the Modal Volume)
+*.npy
+*.memmap
+resid_acts*.json
