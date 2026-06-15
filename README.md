@@ -1,18 +1,13 @@
 # Replicating Matryoshka Sparse Autoencoders
-
-_A replication of **"Learning Multi-Level Features with Matryoshka Sparse Autoencoders" (Bussmann et. al (2025))**([arXiv:2503.17547](https://arxiv.org/abs/2503.17547))_
+_A guided replication of **"Learning Multi-Level Features with Matryoshka Sparse Autoencoders" (Bussmann et. al (2025))**([arXiv:2503.17547](https://arxiv.org/abs/2503.17547))_
 
 [![Blog post](https://img.shields.io/badge/Read%20the%20blog-LessWrong-darkred?style=for-the-badge)](https://www.lesswrong.com/posts/EpLj8FTBdGvt44TTF/how-matryoshka-sparse-autoencoders-recover-feature) [![Paper](https://img.shields.io/badge/Paper-arXiv%3A2503.17547-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2503.17547)
 
-> **Read the full write-up, the story behind this code, on LessWrong...[**Feature Hierarchies Without the Absorption: How Matryoshka SAEs recover hierarchical features\*\*](https://www.lesswrong.com/posts/EpLj8FTBdGvt44TTF/how-matryoshka-sparse-autoencoders-recover-feature)
+**Read the full write-up, the story behind this code, on LessWrong...[Feature Hierarchies Without the Absorption: How Matryoshka SAEs recover hierarchical features](https://www.lesswrong.com/posts/EpLj8FTBdGvt44TTF/how-matryoshka-sparse-autoencoders-recover-feature)**
 
-The paper's central claim is that when features are _hierarchically organized_, a vanilla SAE **absorbs and splits** them, while a Matryoshka SAE, with its nested prefix dictionaries in objective function, **recovers the hierarchy cleanly**. This repo reproduces that claim in two settings:
+The paper's central claim is that when features are **hierarchically organized**, a vanilla SAE **absorbs and splits** them, while a Matryoshka SAE, with its nested prefix dictionaries in objective function, **recovers the hierarchy cleanly**.
 
-1. **Toy model** — a synthetic feature hierarchy, run locally.
-2. **TinyStories transformer** — real residual-stream activations, trained on Modal.
-
-> The official repo is [`noanabeshima/matryoshka-saes`](https://github.com/noanabeshima/matryoshka-saes). The LLM-scale pipeline here was rebuilt from the
-> paper on top of the shared `sae.py`.
+> The paper's official repo is [`noanabeshima/matryoshka-saes`](https://github.com/noanabeshima/matryoshka-saes). The LLM-scale pipeline here was rebuilt from the paper on top of the shared `sae.py`.
 
 ## Layout
 
